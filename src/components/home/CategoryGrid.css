@@ -1,0 +1,107 @@
+/* ── Category Grid ── */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.category-grid__link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  border-radius: var(--radius-lg);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.category-grid__link:hover {
+  color: inherit;
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.category-grid__card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-light);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.category-grid__link:hover .category-grid__card {
+  border-color: transparent;
+}
+
+/* ── Image ── */
+.category-grid__image-wrap {
+  position: relative;
+  height: 120px;
+  overflow: hidden;
+}
+
+.category-grid__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.category-grid__image-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.25;
+  transition: opacity var(--transition-normal);
+}
+
+.category-grid__link:hover .category-grid__image-overlay {
+  opacity: 0.15;
+}
+
+/* ── Body ── */
+.category-grid__body {
+  padding: var(--space-md) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.category-grid__icon {
+  font-size: 1.6rem;
+  line-height: 1;
+  margin-bottom: var(--space-xs);
+}
+
+.category-grid__name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--color-text);
+}
+
+.category-grid__description {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.45;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+
+  .category-grid__image-wrap {
+    height: 100px;
+  }
+}

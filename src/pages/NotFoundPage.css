@@ -1,0 +1,24 @@
+.not-found__content {
+  text-align: center;
+  padding: var(--space-3xl) 0;
+}
+
+.not-found__code {
+  display: block;
+  font-size: 6rem;
+  font-weight: 700;
+  color: var(--color-border);
+  font-family: var(--font-heading);
+  line-height: 1;
+  margin-bottom: var(--space-md);
+}
+
+.not-found__content h1 {
+  margin-bottom: var(--space-md);
+}
+
+.not-found__content p {
+  color: var(--color-text-light);
+  margin-bottom: var(--space-xl);
+  font-size: 1.1rem;
+}

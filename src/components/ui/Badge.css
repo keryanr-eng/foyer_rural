@@ -1,0 +1,18 @@
+.badge {
+  display: inline-block;
+  font-weight: 600;
+  border-radius: 20px;
+  white-space: nowrap;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+
+.badge--sm {
+  padding: 3px 10px;
+  font-size: 0.72rem;
+}
+
+.badge--md {
+  padding: 5px 14px;
+  font-size: 0.82rem;
+}

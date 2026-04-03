@@ -1,0 +1,77 @@
+/* ── Mobile Menu Overlay ── */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1000;
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(100%);
+  transition: transform var(--transition-smooth);
+}
+
+.mobile-menu--open {
+  transform: translateX(0);
+}
+
+/* ── Close Button ── */
+.mobile-menu__close {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  border-radius: var(--radius-md);
+  transition: background-color var(--transition-fast);
+}
+
+.mobile-menu__close:hover {
+  background-color: var(--color-bg-section);
+}
+
+.mobile-menu__close-icon {
+  font-size: 1.6rem;
+  color: var(--color-text);
+  line-height: 1;
+}
+
+/* ── Navigation Links ── */
+.mobile-menu__nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.mobile-menu__link {
+  font-size: 1.2rem;
+  color: var(--color-text-light);
+  text-decoration: none;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-md);
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+  font-weight: 500;
+}
+
+.mobile-menu__link:hover {
+  color: var(--color-primary);
+  background-color: var(--color-bg-section);
+}
+
+.mobile-menu__link--active {
+  color: var(--color-primary);
+  font-weight: 600;
+  background-color: rgba(43, 106, 124, 0.08);
+}

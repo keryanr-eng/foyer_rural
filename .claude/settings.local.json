@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.fr-saint-georges-dorques.com)",
+      "Bash(npm run:*)",
+      "Bash(grep -r \"PORT\\\\|port\\\\|5173\\\\|3000\" /c/Foyer_Rural/foyer-site/foyer_rural --exclude-dir=node_modules --exclude-dir=Reference --exclude=*.lock)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}

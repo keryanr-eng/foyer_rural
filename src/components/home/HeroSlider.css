@@ -1,0 +1,87 @@
+/* ── Hero Banner ── */
+.hero {
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-4xl) var(--space-lg);
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+  background-color: #1d4e5c;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(29, 78, 92, 0.88) 0%,
+    rgba(26, 58, 68, 0.82) 50%,
+    rgba(43, 106, 124, 0.75) 100%
+  );
+  z-index: 0;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  max-width: 600px;
+}
+
+.hero__title {
+  font-size: 3.4rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin: 0;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.hero__subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  font-family: var(--font-body);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
+}
+
+.hero__tagline {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin: var(--space-sm) 0 var(--space-lg);
+  font-style: italic;
+  font-family: var(--font-body);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 340px;
+    padding: var(--space-3xl) var(--space-md);
+  }
+
+  .hero__title {
+    font-size: 2.4rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.05rem;
+  }
+}
+
+@media (min-width: 769px) {
+  .hero {
+    min-height: 480px;
+  }
+}

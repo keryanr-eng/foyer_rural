@@ -1,0 +1,15 @@
+/* ── Home Page ── */
+.home-page {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+}
+
+.home-page .section--warm {
+  background-color: var(--color-bg-warm);
+}
+
+.home-page__news-cta {
+  text-align: center;
+  margin-top: var(--space-xl);
+}

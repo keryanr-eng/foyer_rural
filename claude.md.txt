@@ -1,0 +1,41 @@
+# Contexte du projet
+
+Ce projet est le site du foyer rural de Saint-Georges-d'Orques.
+Objectif : moderniser le site sans perdre son identité locale, associative, chaleureuse et familiale.
+
+# Priorités
+
+1. Préserver le contenu et l'esprit du site existant
+2. Améliorer fortement l'ergonomie et la lisibilité
+3. Rendre le site propre sur mobile
+4. Améliorer accessibilité, SEO local et performances
+5. Garder une base de code simple, maintenable et claire
+
+# Style attendu
+
+- Ambiance : associative, conviviale, locale, rassurante
+- Pas de design trop “startup”, trop froid, ni trop luxueux
+- Interface moderne mais simple
+- Bonne lisibilité pour un public large, y compris peu à l'aise avec le web
+- Navigation évidente
+- Pages d'activités, horaires, actualités, contact et inscriptions très faciles à comprendre
+
+# Règles de travail
+
+- Toujours commencer par analyser l'existant avant de modifier
+- Proposer un plan détaillé avant toute grosse refonte
+- Conserver ce qui fonctionne déjà
+- Réaliser les changements par étapes logiques
+- Ne jamais casser le contenu existant sans justification
+- Expliquer brièvement les choix importants
+- Favoriser des composants réutilisables et un code propre
+- Vérifier le responsive mobile
+- Vérifier accessibilité de base et SEO de base
+- Optimiser les images et la performance si pertinent
+
+# Livrables attendus
+
+- Audit rapide des problèmes actuels
+- Plan d'amélioration priorisé
+- Implémentation progressive
+- Résumé final des changements
